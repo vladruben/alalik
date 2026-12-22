@@ -9,7 +9,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local RunService = game:GetService("RunService")
 local localPlayer = Players.LocalPlayer
 
-assert(game.GameId == 10778606050, "⚠ Скрипт создан только для Empoeirados!")
+assert(game.GameId == 121030991128752, "⚠ Скрипт создан только для Empoeirados!")
 
 -- ═══════════════════════════════════════════════════════════════
 --  Runtime система (управление жизненным циклом)
